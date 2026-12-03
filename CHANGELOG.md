@@ -1,4 +1,6 @@
 ## v1.0
 
-### Added
-- Added a print statement to the password validation function to display the password being checked before validation.
+### Changed
+- Updated password validation to require at least 10 characters.
+- Updated email validation to require both `@` and `.`.
+- Updated vowel counter to include uppercase vowels.
